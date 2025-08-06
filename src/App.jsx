@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 // import Nav from '/'components/Nav'
 // import Card from './components/Card'
 // import Props from './components/Props'
+import { BrowserRouter,Route,Routes } from 'react-router-dom';
 
 
 function App() {
@@ -37,12 +38,12 @@ function App() {
   </div>  */}
   {/* <Conditional/> */}
   
-  <BrowseRouter>
+  <BrowserRouter>
    <Routes>
     <Route path="/" element={<Home/>}>
     </Route>
    </Routes>
-  </BrowseRouter>
+  </BrowserRouter>
 
     
     </>

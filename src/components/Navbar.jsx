@@ -16,7 +16,7 @@ const Navbar = () => {
 				<div className="nav-links">
 				<ul>
 					<li>
-						<a href="">SAVE MORE ON APP</a>
+						<a href="">SAVE MORE ON</a>
 					</li>
 					<li>
 						<a href="">BECOME A SELLER</a>
@@ -25,7 +25,7 @@ const Navbar = () => {
 						<a href="">HELP & SUPPORT</a>
 					</li>
 					<li>
-						<a href="">LOGIN</a>
+						<a href="">LOG IN</a>
 					</li>
 					<li>
 						<a href="">SIGN UP</a>
